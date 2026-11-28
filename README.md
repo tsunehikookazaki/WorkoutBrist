@@ -1,2 +1,2 @@
-二重に起動する不具合を修正　　
+二重に起動する不具合を修正  
 WorkoutStrechとBristWalkを一つのアプリに
